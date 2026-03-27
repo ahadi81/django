@@ -1,0 +1,10 @@
+create a venv
+install django
+create a new django project called "name project"
+create an app called my app
+launch your app in vs code
+create templates and static folders and urls file
+configure your project to point on app url
+configure setting file on install
+create two html files in templates add images and css
+
